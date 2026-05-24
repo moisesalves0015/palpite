@@ -1,0 +1,6 @@
+{
+  "name": "Top 10 Palpites",
+  "description": "Um jogo de tabuleiro divertido para jogar com amigos! Dê palpites para adivinhar os itens de qualquer lista Top 10, com temas predefinidos ou gerados por inteligência artificial.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
